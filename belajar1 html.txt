@@ -1,20 +1,20 @@
 <!DOCTYPE html> 
 <html> 
 <head>
-   <meta charset="UTF-8">
-   <title>Teachable Machine Webcam</title> 
+ <meta charset="UTF-8">
+ <title>Teachable Machine Webcam</title> 
 </head> 
 <body>
-   <h1>Deteksi Wajah</h1>
-   <button type="button" onclick="init()">Mulai Kamera</button>
-   <div><canvas id="canvas"></canvas></div>
-   <div id="label-container"></div>
+ <h1>Deteksi Wajah</h1>
+ <button type="button" onclick="init()">Mulai Kamera</button>
+ <div><canvas id="canvas"></canvas></div>
+ <div id="label-container"></div>
 
-    <script 
+ <script 
 src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teacha blemachine-image.min.js"></script>
-   <script type="text/javascript">
-     const URL = " https://teachablemachine.withgoogle.com/models/[...] ";
-     let model, webcam, labelContainer, maxPredictions; 
+ <script type="text/javascript">
+  const URL = "https://teachablemachine.withgoogle.com/models/[...]";
+  let model, webcam, labelContainer, maxPredictions; 
 async function init() {
    const modelURL = URL + "model.json";  
    const metadataURL = URL + "metadata.json"; 
